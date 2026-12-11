@@ -1,0 +1,28 @@
+# Rust 构建产物
+/target/
+
+# 编辑器
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# 动画资源体积大，由下载脚本或本地放置，不纳入版本库
+*.gif
+*.webm
+resource/
+resource - 副本/
+resource-webm/
+
+# 本地下载素材、缓存与工作区数据，不纳入版本库
+__pycache__/
+*.pyc
+back/get/*/downloads/
+.workbuddy/
+
+# 运行期配置与日志
+pet_config.json
+*.log
